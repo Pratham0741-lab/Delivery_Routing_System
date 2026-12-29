@@ -23,6 +23,7 @@ Pratham writes this.
 | `03_pilot.ipynb` | 500 cases each in Hubli and Lyon, go or no-go decision | done |
 | `04_make_dataset.ipynb` | 33 cities, 500 cases each. Runs in 30-minute chunks: run it again to continue | done |
 | `05_simple_models.ipynb` | Simple rule, linear regression and LightGBM, compared on the validation cities | done |
+| `06_pytorch_model.ipynb` | A small PyTorch network that reads every remaining stop, compared with the simple models | done |
 
 ## Limits so far
 
