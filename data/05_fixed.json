@@ -1,0 +1,41 @@
+{
+  "wanted_share": 0.9,
+  "features": [
+    "detour_s",
+    "detour_percent",
+    "keep_before_s",
+    "keep_after_s",
+    "stops_left",
+    "share_done",
+    "closed_pieces",
+    "closed_m",
+    "slow_legs",
+    "worst_leg_extra_s",
+    "worst_leg_before_s",
+    "worst_leg_position",
+    "slower_trips_percent",
+    "slower_into_percent",
+    "slower_out_percent",
+    "nearest_in_extra_s",
+    "nearest_out_extra_s",
+    "faster_ways_in",
+    "faster_ways_out"
+  ],
+  "cutoffs_s": {
+    "simple rule": 60.15899999999996,
+    "linear, seconds": 13.712706613155888,
+    "linear, share": 7.613207390239668,
+    "LightGBM, seconds": 6.87294923255254,
+    "LightGBM, share": 8.246145706485851
+  },
+  "lightgbm": {
+    "seconds": {
+      "leaves": 16,
+      "trees": 800
+    },
+    "share": {
+      "leaves": 31,
+      "trees": 200
+    }
+  }
+}

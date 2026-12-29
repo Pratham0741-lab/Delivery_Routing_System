@@ -22,12 +22,14 @@ Pratham writes this.
 | `02_three_choices.ipynb` | KEEP, REPAIR and REPLAN on 200 cases in one city, with all checks | done |
 | `03_pilot.ipynb` | 500 cases each in Hubli and Lyon, go or no-go decision | done |
 | `04_make_dataset.ipynb` | 33 cities, 500 cases each. Runs in 30-minute chunks: run it again to continue | done |
+| `05_simple_models.ipynb` | Simple rule, linear regression and LightGBM, compared on the validation cities | done |
 
 ## Limits so far
 
 - Travel time is free-flow, from road length and speed. There is no live traffic.
 - Most roads have no speed tag, so their speed comes from our own table by road type. These speeds are assumptions.
 - The map ends 5 km from the city centre in each direction, so detours outside it are not seen.
+- With one vehicle and at most 50 stops, computing a new plan takes less than a second. So it is possible to compute it first and decide after. We did not test larger problems, where that is slower.
 
 ## Conclusion
 
