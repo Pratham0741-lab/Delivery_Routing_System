@@ -21,6 +21,7 @@ Pratham writes this.
 | `01_roads_and_one_closure.ipynb` | One city, one closure: how many travel times change | done |
 | `02_three_choices.ipynb` | KEEP, REPAIR and REPLAN on 200 cases in one city, with all checks | done |
 | `03_pilot.ipynb` | 500 cases each in Hubli and Lyon, go or no-go decision | done |
+| `04_make_dataset.ipynb` | 33 cities, 500 cases each. Runs in 30-minute chunks: run it again to continue | done |
 
 ## Limits so far
 
