@@ -19,7 +19,11 @@ A road closes in Montreal with 16 stops left. Keeping the order takes 70.1 minut
 
 ## Why I chose this problem
 
-Pratham writes this.
+Delivery companies such as Amazon, Swiggy, Zomato and Delhivery work in dense Indian cities like Mumbai and Pune. There, monsoon flooding or a blocked road can break a planned route while the vehicle is already on the way.
+
+A solver such as Google OR-Tools can then make a new plan. But a new plan also changes the order of the stops, and it is not obvious that the time saved is worth it. I wanted to measure that saving first, and then test whether a model can predict it at the moment the road closes.
+
+I also wanted the test to be realistic. So I used real OpenStreetMap roads instead of made-up maps, and tested the models on cities they had never seen.
 
 ## How it works
 
@@ -99,11 +103,18 @@ One recent paper suggests rules for deciding when to replan. We did not find a t
 
 ## Conclusion
 
-Pratham writes this.
+In most cases, a new plan was not worth making. When a closure slowed the vehicle down, replanning saved nothing in 74.7% of the test cases. The savings that do exist are concentrated: 10% of the cases hold 82% of all the time saved.
+
+The models helped a little in cities they had not seen. To keep 90% of the saving, the simple rule needed a new plan in 35.0% of cases and the network in 29.2%. Linear regression was almost as good, at 29.4%. The network did not clearly reduce how many plans changed, and with cut-offs fixed in advance every method missed the 90% goal.
+
+The practical lesson is to start with the simple rule. With one vehicle, making a new plan takes less than a second, so a dispatcher can also just compute it and compare. A prediction would matter more where planning is slow, which this project did not test.
 
 ## What I would do next
 
-Pratham writes this.
+- **Several vehicles.** Let vehicles share orders and take over stops from each other. Planning is harder there, so knowing when to replan could be worth more.
+- **Real traffic.** Replace the fixed road speeds with speeds learned from past traffic data, so that the travel times change during the day.
+- **Electric vehicles.** Add battery level and charging stops, which limit the detours a vehicle can take.
+- **An interactive demo.** Build a map of Pune or Mumbai where a user clicks a road to close it, and sees KEEP, REPAIR and REPLAN side by side with the predicted saving.
 
 ## How to run
 
