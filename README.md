@@ -9,7 +9,6 @@ When a road closes, a delivery vehicle can keep its stop order and drive around 
 - For the same saving, a neural network needs fewer replans than a simple rule (29.2% against 35.0% of cases), but it changes about as many plans.
 - Linear regression does almost as well as the network (29.4%).
 
-**Claude Code helped write the code in this project.**
 
 ## One example
 
